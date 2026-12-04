@@ -173,10 +173,12 @@ html:not(.light) .light-only { display: none; }
   transform-origin: right;
   transition: transform var(--dur-slow) var(--ease);
 }
-.nav-links a:hover { color: var(--text); }
-.nav-links a:hover::after,
 .nav-links a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
 .nav-links a[aria-current="page"] { color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+}
 
 /* ============ BUTTONS ============ */
 .btn {
