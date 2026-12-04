@@ -604,7 +604,9 @@ html:not(.js) .flip-btn { display: none; }
     padding: var(--s3) var(--s2);
     color: var(--text);
     font: 400 1rem/1.5rem var(--sans);
+    -webkit-tap-highlight-color: transparent;
   }
+  .js .nav-links a:focus:not(:focus-visible) { outline: none; }
   .js .nav-links a[aria-current="page"] { color: var(--accent); }
   .js .nav-links.is-open {
     transform: translateX(0);

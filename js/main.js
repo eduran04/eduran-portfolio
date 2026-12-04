@@ -21,10 +21,7 @@
       navBackdrop.inert = !shouldOpen;
       navBackdrop.setAttribute('aria-hidden', String(!shouldOpen));
       root.classList.toggle('nav-menu-open', shouldOpen);
-      if (shouldOpen) {
-        const activeLink = navLinks.querySelector('a[aria-current="page"]') || navLinks.querySelector('a');
-        activeLink.focus();
-      } else if (restoreFocus) navToggle.focus();
+      if (!shouldOpen && restoreFocus) navToggle.focus();
     };
 
     navToggle.addEventListener('click', () => setMenuOpen(!isMenuOpen()));
