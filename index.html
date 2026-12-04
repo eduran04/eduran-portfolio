@@ -31,7 +31,10 @@
   <div class="wrap">
     <a href="index.html" class="nav-home" aria-label="Elizandro Duran, home">ED</a>
     <div class="nav-right">
-      <ul class="nav-links">
+      <button class="btn nav-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav-links">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="index.html" aria-current="page">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="education.html">Education</a></li>
@@ -42,6 +45,7 @@
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       </button>
     </div>
+    <button class="nav-backdrop" type="button" aria-label="Close navigation" aria-hidden="true" tabindex="-1"></button>
   </div>
 </nav>
 <header class="page-head wrap">
